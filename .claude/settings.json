@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/prevent-push.py"
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "dev-browser@dev-browser-marketplace": true
+  }
+}
